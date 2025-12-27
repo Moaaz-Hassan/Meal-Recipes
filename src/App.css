@@ -1,0 +1,40 @@
+.heading-font {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 32px;
+    font-weight: bolder;
+    color: aliceblue;
+}
+.sup-heading-font{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 28px;
+    font-weight: normal;
+    color: aliceblue;
+}
+.small-text-font{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 22px;
+    font-weight: light;
+    color: aliceblue;
+}
+
+.xx-small-text-font{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: light;
+    color: aliceblue;
+}
+
+@media (max-width : 650px) {
+    .heading-font {
+        font-size: 29px;
+    }
+    .sup-heading-font{
+        font-size: 25px;
+    }
+    .small-text-font{
+        font-size: 20px;
+    }
+    .xx-small-text-font{
+        font-size: 17px;
+    }
+}
